@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chess — HTML / CSS / JS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Chess — Demo</h1>
+      <div class="controls">
+        <button id="btn-reset">Reset</button>
+        <button id="btn-flip">Flip</button>
+        <button id="btn-suggest">Suggest Moves</button>
+        <button id="btn-undo">Undo</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <div id="board" class="board-wrap" role="grid" aria-label="Chess board"></div>
+
+      <aside class="info">
+        <div id="turn" class="small">Turn: White</div>
+        <section class="small" style="margin-top:12px">
+          <strong>Notes</strong>
+          <ul>
+            <li>Basic move checking implemented for all pieces.</li>
+            <li>Missing: check/checkmate detection, castling, en-passant (TODOs).</li>
+            <li>Promotion is auto-promote to queen in this version.</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      <small>Click a piece to select, then click a target square to move. Works offline — no server required.</small>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
